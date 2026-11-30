@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W8PLL0TC8P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W8PLL0TC8P');
+</script>
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>만성 통증과 신경계: 왜 통증은 오래 지속되는가 | NervLock</title>
+  <meta name="description" content="만성 통증이 조직 손상 없이도 지속되는 이유를 신경과학으로 설명합니다. 중추감작(Central Sensitization)의 메커니즘, 증상, 치료 접근을 신경과 전문의가 근거 중심으로 해설합니다."/>
+  <link rel="canonical" href="https://nervlocklab.com/blog/만성통증-중추감작/"/>
+  <link rel="alternate" hreflang="ko" href="https://nervlocklab.com/blog/만성통증-중추감작/"/>
+  <link rel="alternate" hreflang="en" href="https://nervlocklab.com/blog/chronic-pain-central-sensitization/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="만성 통증과 신경계: 왜 통증은 오래 지속되는가"/>
+  <meta property="og:description" content="중추감작(Central Sensitization)의 과학 — 조직은 나았는데 통증이 계속되는 이유를 신경과 전문의가 설명합니다."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://nervlocklab.com/blog/만성통증-중추감작/"/>
+  <meta property="og:site_name" content="NervLock Lab"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <meta property="article:published_time" content="2026-11-30"/>
+  <meta property="article:modified_time" content="2026-11-30"/>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif; color: #1a1a2e; background: #fff; font-size: 17px; line-height: 1.7; }
+    a { text-decoration: none; color: inherit; }
+    :root {
+      --navy: #0d2545; --navy2: #163561;
+      --teal: #1a7a6e; --teal2: #22a090;
+      --gold: #b8922a; --gold2: #d4a843;
+      --gray: #f4f6f9; --gray2: #e8ecf2;
+      --muted: #5a6278;
+    }
+
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(13,37,69,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .nav-logo { font-size: 20px; font-weight: 900; color: #fff; white-space: nowrap; }
+    .nav-logo span { color: var(--gold2); }
+    .nav-back { font-size: 14px; color: rgba(255,255,255,0.7); display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+    .nav-back:hover { color: var(--gold2); }
+    .lang-toggle { display: flex; border: 1px solid rgba(255,255,255,0.22); border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+    .lang-btn { padding: 5px 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.5px; color: rgba(255,255,255,0.5); transition: all 0.18s; }
+    .lang-btn + .lang-btn { border-left: 1px solid rgba(255,255,255,0.22); }
+    .lang-btn.active { background: rgba(255,255,255,0.18); color: #fff; }
+
+    .article-wrap { max-width: 760px; margin: 0 auto; padding: 60px 24px 100px; }
+
+    .article-hero { background: linear-gradient(135deg, var(--navy) 0%, #0f4f6e 100%); border-radius: 24px; padding: 52px 48px; margin-bottom: 48px; position: relative; overflow: hidden; }
+    .article-hero::before { content: '🧠'; position: absolute; right: 32px; top: 32px; font-size: 80px; opacity: 0.15; }
+    .article-tag { display: inline-flex; align-items: center; gap: 6px; background: rgba(26,122,110,0.3); border: 1px solid rgba(26,122,110,0.5); border-radius: 50px; font-size: 12px; font-weight: 700; color: #6ee7da; padding: 4px 14px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; }
+    .article-title { font-size: clamp(22px, 3.5vw, 34px); font-weight: 900; color: #fff; line-height: 1.3; margin-bottom: 20px; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 20px; }
+    .article-meta-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.65); }
+    .article-meta-item strong { color: rgba(255,255,255,0.9); font-weight: 700; }
+
+    .lang-switch-banner { background: var(--gray); border: 1px solid var(--gray2); border-radius: 14px; padding: 14px 20px; margin-bottom: 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .lang-switch-banner span { font-size: 14px; color: var(--muted); }
+    .lang-switch-link { font-size: 13px; font-weight: 700; color: var(--teal2); border: 1px solid var(--teal2); border-radius: 50px; padding: 6px 16px; transition: all 0.2s; white-space: nowrap; }
+    .lang-switch-link:hover { background: var(--teal2); color: #fff; }
+
+    .abstract { background: linear-gradient(135deg, rgba(26,122,110,0.06), rgba(26,122,110,0.02)); border-left: 4px solid var(--teal2); border-radius: 0 16px 16px 0; padding: 24px 28px; margin-bottom: 48px; }
+    .abstract-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal2); margin-bottom: 10px; }
+    .abstract p { font-size: 15px; color: #2a3a4a; line-height: 1.85; margin: 0; font-style: italic; }
+
+    .article-body h2 { font-size: 24px; font-weight: 900; color: var(--navy); margin: 52px 0 16px; line-height: 1.35; padding-bottom: 12px; border-bottom: 2px solid var(--gray2); }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-size: 19px; font-weight: 800; color: var(--navy2); margin: 36px 0 12px; }
+    .article-body p { font-size: 16px; color: #2a2a3e; line-height: 1.95; margin-bottom: 20px; }
+    .article-body ul, .article-body ol { padding-left: 24px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .article-body li { font-size: 15px; color: #3a3a50; line-height: 1.75; }
+    .article-body strong { color: var(--navy); }
+
+    .callout { background: linear-gradient(135deg, rgba(26,122,110,0.07), rgba(26,122,110,0.02)); border-left: 4px solid var(--teal2); border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 28px 0; font-size: 15px; color: var(--navy); font-style: italic; line-height: 1.85; }
+    .callout strong { color: var(--teal); font-style: normal; }
+
+    .evidence-box { background: var(--gray); border-radius: 14px; padding: 20px 24px; margin: 28px 0; }
+    .evidence-box h4 { font-size: 12px; font-weight: 800; color: var(--teal2); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+    .evidence-box ul { margin: 0; padding-left: 0; display: flex; flex-direction: column; gap: 6px; }
+    .evidence-box li { font-size: 13px; color: var(--muted); list-style: none; padding-left: 0; }
+
+    .symptom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+    .symptom-card { background: var(--gray); border-radius: 14px; padding: 18px 20px; border: 1px solid var(--gray2); }
+    .symptom-card h4 { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .symptom-card p { font-size: 13px; color: var(--muted); line-height: 1.65; margin: 0; }
+
+    .disease-tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; padding: 0; list-style: none; }
+    .disease-tags li { background: rgba(26,122,110,0.08); border: 1px solid rgba(26,122,110,0.25); border-radius: 50px; padding: 5px 14px; font-size: 14px; color: var(--teal); font-weight: 600; }
+
+    .summary-box { background: linear-gradient(135deg, var(--navy), #0f4f6e); border-radius: 20px; padding: 36px; margin: 48px 0 32px; }
+    .summary-box h3 { font-size: 18px; font-weight: 900; color: #fff; margin-bottom: 18px; }
+    .summary-box ul { padding-left: 20px; gap: 10px; }
+    .summary-box li { font-size: 15px; color: rgba(255,255,255,0.88); }
+
+    .redflag-box { background: #fff8f0; border: 1px solid #f5c08a; border-left: 4px solid #e07020; border-radius: 0 14px 14px 0; padding: 20px 24px; margin: 32px 0; }
+    .redflag-box h4 { font-size: 14px; font-weight: 800; color: #b05010; margin-bottom: 12px; }
+    .redflag-box ul { padding-left: 18px; gap: 8px; }
+    .redflag-box li { font-size: 14px; color: #7a4010; }
+
+    .limitation-note { background: var(--gray); border: 1px solid var(--gray2); border-radius: 12px; padding: 18px 22px; margin: 28px 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+
+    .author-card { background: var(--gray); border-radius: 20px; padding: 28px 32px; margin-top: 64px; display: flex; align-items: flex-start; gap: 20px; }
+    .author-avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--navy), var(--teal)); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .author-info h4 { font-size: 17px; font-weight: 900; color: var(--navy); margin-bottom: 4px; }
+    .author-info .creds { font-size: 13px; color: var(--teal); font-weight: 600; margin-bottom: 10px; }
+    .author-info p { font-size: 13px; color: var(--muted); line-height: 1.65; margin: 0; }
+
+    .related { margin-top: 64px; }
+    .related h3 { font-size: 20px; font-weight: 900; color: var(--navy); margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .related-card { background: var(--gray); border-radius: 16px; padding: 20px; border: 1px solid var(--gray2); transition: border-color 0.2s; }
+    .related-card:hover { border-color: var(--teal2); }
+    .related-card .tag { font-size: 11px; font-weight: 700; color: var(--teal); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+    .related-card h4 { font-size: 15px; font-weight: 800; color: var(--navy); line-height: 1.4; }
+
+    footer { background: #0a1a32; color: rgba(255,255,255,0.5); padding: 32px 0; margin-top: 0; }
+    .footer-bottom { max-width: 900px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+
+    .sig-block { border-top: 2px solid var(--gray2); margin-top: 48px; padding-top: 24px; }
+    .sig-main { font-size: 14px; color: var(--navy); font-weight: 700; margin-bottom: 12px; line-height: 1.7; }
+    .sig-creds { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .sig-creds li { font-size: 13px; color: var(--muted); padding-left: 14px; position: relative; line-height: 1.6; }
+    .sig-creds li::before { content: "·"; position: absolute; left: 0; color: var(--teal2); font-weight: 900; }
+    .sig-notice { font-size: 12px; color: var(--muted); font-style: italic; line-height: 1.7; }
+
+    @media (max-width: 600px) {
+      .article-hero { padding: 36px 28px; }
+      .symptom-grid, .related-grid { grid-template-columns: 1fr; }
+      .author-card { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Nerv<span>Lock</span></a>
+    <a href="/blog/" class="nav-back">← 뇌 건강 블로그</a>
+    <div class="lang-toggle">
+      <a href="/blog/만성통증-중추감작/" class="lang-btn active">KR</a>
+      <a href="/blog/chronic-pain-central-sensitization/" class="lang-btn">EN</a>
+    </div>
+  </div>
+</nav>
+
+<div class="article-wrap">
+
+  <div class="article-hero">
+    <div class="article-tag">통증 · 자율신경</div>
+    <h1 class="article-title">만성 통증과 신경계:<br>왜 통증은 오래 지속되는가</h1>
+    <div class="article-meta">
+      <div class="article-meta-item">👩‍⚕️ <strong>Dr.H (함지현)</strong> — 신경과 전문의, NervLock 설립자</div>
+      <div class="article-meta-item">📅 2026년 11월 30일</div>
+      <div class="article-meta-item">⏱ 약 10분</div>
+    </div>
+  </div>
+
+  <div class="lang-switch-banner">
+    <span>🌐 Read this article in English?</span>
+    <a href="/blog/chronic-pain-central-sensitization/" class="lang-switch-link">Read in English →</a>
+  </div>
+
+  <div class="abstract">
+    <div class="abstract-label">요약</div>
+    <p>무릎을 다쳤는데 조직은 다 나았다고 했습니다. 그런데 통증은 여전합니다. 허리 디스크 수술 후 사진상으로는 깨끗한데, 움직일 때마다 아픕니다. 만성 통증이 조직 손상 없이도 지속되는 이유는 중추감작(Central Sensitization)이라는 신경계 변화에 있습니다. 이 글은 그 메커니즘과 치료 접근을 근거 중심으로 설명합니다.</p>
+  </div>
+
+  <div class="article-body">
+
+    <h2>통증이란 무엇인가</h2>
+    <p>통증은 단순히 손상된 조직에서 오는 신호가 아닙니다. 국제통증학회(IASP)는 통증을 다음과 같이 정의합니다.</p>
+
+    <div class="callout">
+      "실제 또는 잠재적인 조직 손상과 연관되거나, 그러한 손상으로 묘사되는 불쾌한 감각적·정서적 경험"
+      <br><strong>— International Association for the Study of Pain (IASP), 2020</strong>
+    </div>
+
+    <p>여기서 중요한 단어는 <strong>"잠재적인"</strong>과 <strong>"정서적"</strong>입니다. 통증은 조직 손상의 직접적인 결과가 아닐 수 있으며, 뇌와 신경계가 위협을 "판단"하여 만들어내는 출력 신호입니다. 즉, 통증은 조직에 있는 것이 아니라 신경계가 만들어내는 것입니다.</p>
+
+    <h2>급성 통증과 만성 통증의 차이</h2>
+    <p>급성 통증은 경보 시스템입니다. 발목을 삐면 아프고, 쉬면 낫습니다. 경보가 울리고, 위협이 사라지면 경보도 꺼집니다.</p>
+    <p>만성 통증은 다릅니다. 원래의 손상이 사라졌는데도 경보가 계속 울립니다. 왜 그럴까요? 이 질문에 답하는 개념이 <strong>중추감작(Central Sensitization)</strong>입니다.</p>
+
+    <h2>중추감작이란 무엇인가</h2>
+    <p>중추감작은 척수와 뇌(중추신경계)가 과도하게 민감해진 상태를 말합니다. 신경계가 반복적인 통증 신호에 노출되면, 그 신호를 처리하는 방식 자체가 변합니다.</p>
+    <p>쉽게 비유하면 이렇습니다. 처음에는 큰 소리가 나야 경보가 울립니다. 하지만 경보가 반복적으로 울리다 보면, 작은 소리에도 경보가 울리기 시작합니다. 심지어 소리가 없어도 경보가 울리는 상태가 됩니다. 중추감작이 바로 이런 상태입니다.</p>
+    <p>신경과학적으로는 다음과 같은 변화가 일어납니다.</p>
+    <ul>
+      <li><strong>통증 처리 뉴런의 흥분 역치 저하</strong> — 작은 자극에도 활성화됩니다.</li>
+      <li><strong>수용 영역 확대</strong> — 통증이 느껴지는 범위가 넓어집니다.</li>
+      <li><strong>억제 시스템 약화</strong> — 통증을 조절하는 하향 억제 경로의 기능이 줄어듭니다.</li>
+      <li><strong>중추신경계 구조적 변화</strong> — 반복적 활성화로 시냅스 연결이 강화됩니다(신경 가소성).</li>
+    </ul>
+    <p>이 변화들이 합쳐지면, 통증 시스템이 평소보다 훨씬 낮은 역치로 작동하게 됩니다.</p>
+
+    <h2>중추감작의 증상들</h2>
+    <p>중추감작이 있을 때는 다음과 같은 경험이 나타날 수 있습니다.</p>
+
+    <div class="symptom-grid">
+      <div class="symptom-card">
+        <h4>통각과민 (Hyperalgesia)</h4>
+        <p>원래 아파야 할 자극이 훨씬 더 아프게 느껴집니다.</p>
+      </div>
+      <div class="symptom-card">
+        <h4>이질통 (Allodynia)</h4>
+        <p>가벼운 접촉, 옷이 스치는 느낌처럼 원래 아프지 않아야 할 자극이 통증으로 느껴집니다.</p>
+      </div>
+      <div class="symptom-card">
+        <h4>광범위한 통증</h4>
+        <p>처음에는 한 부위만 아팠는데, 시간이 지나면서 여러 곳이 아파집니다.</p>
+      </div>
+      <div class="symptom-card">
+        <h4>감각 과민</h4>
+        <p>소음, 빛, 냄새에 예민해질 수 있으며, 자극이 사라진 뒤에도 통증이 계속됩니다.</p>
+      </div>
+    </div>
+
+    <h2>어떤 질환에서 나타나는가</h2>
+    <p>중추감작은 특정 질환에만 국한된 현상이 아닙니다. 겉으로 보이는 조직 손상의 정도와 통증의 정도가 일치하지 않는 다양한 만성 통증 상태에서 관찰됩니다.</p>
+
+    <ul class="disease-tags">
+      <li>섬유근통 (Fibromyalgia)</li>
+      <li>만성 허리 통증</li>
+      <li>만성 두통 / 편두통</li>
+      <li>과민성 대장 증후군</li>
+      <li>복합부위통증증후군 (CRPS)</li>
+      <li>만성 골반통</li>
+      <li>측두하악관절 장애</li>
+    </ul>
+
+    <p>이 질환들의 공통점은 조직 손상 정도와 통증 정도가 일치하지 않는 경우가 많다는 것입니다. 중추감작은 그 불일치를 설명하는 핵심 메커니즘 중 하나입니다.</p>
+
+    <h2>왜 중추감작이 생기는가</h2>
+    <p>중추감작의 원인은 아직 완전히 밝혀지지 않았습니다. 여러 요인이 복합적으로 작용하는 것으로 보입니다.</p>
+    <ul>
+      <li><strong>지속적인 말초 통증 신호:</strong> 오래 지속된 급성 통증이 중추신경계를 변화시킬 수 있습니다.</li>
+      <li><strong>수면 장애:</strong> 수면 부족은 통증 역치를 낮추는 것으로 알려져 있습니다.</li>
+      <li><strong>심리적 요인:</strong> 불안, 우울, 스트레스는 하향 조절 시스템에 영향을 줄 수 있습니다.</li>
+      <li><strong>유전적 소인:</strong> 일부 사람은 중추감작에 취약한 신경계를 가질 수 있습니다.</li>
+      <li><strong>과거 외상:</strong> 신체적·심리적 외상 경험이 관련될 수 있습니다.</li>
+    </ul>
+    <p>이 중 어느 하나가 단독 원인인 경우는 드뭅니다.</p>
+
+    <h2>중추감작은 치료될 수 있는가</h2>
+    <p>중추감작은 고정된 상태가 아닙니다. 신경계는 가소성(plasticity)을 가지고 있으며, 적절한 접근으로 변화할 수 있다는 근거가 있습니다.</p>
+    <ul>
+      <li><strong>통증 교육 (Pain Neuroscience Education):</strong> 통증의 신경과학적 메커니즘을 이해하는 것만으로도 통증 경험이 달라질 수 있다는 연구들이 있습니다. 통증을 "위협"이 아닌 "과민해진 경보"로 이해하는 것이 출발점입니다.</li>
+      <li><strong>적절한 운동:</strong> 과하지 않고 점진적인 운동은 하향 억제 시스템을 활성화하고 통증 역치를 높이는 데 도움이 될 수 있습니다.</li>
+      <li><strong>수면 개선:</strong> 수면의 질을 높이는 것이 통증 조절에 의미 있는 영향을 줄 수 있습니다.</li>
+      <li><strong>심리적 접근:</strong> 인지행동치료(CBT), 수용전념치료(ACT) 등은 만성 통증 관리에서 근거를 갖추고 있습니다.</li>
+      <li><strong>약물 치료:</strong> 중추감작에 작용하는 약물이 사용되기도 합니다. 개인 상황에 따라 다르며, 반드시 담당 의사와 상의가 필요합니다.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>중요:</strong> 이 접근들은 "통증이 마음의 문제"라는 의미가 아닙니다. 통증은 실재하고, 신경계의 실제 변화를 반영합니다. 다만 그 변화가 조직이 아닌 신경계에 있다는 것입니다.
+    </div>
+
+    <div class="redflag-box">
+      <h4>⚠ 언제 의료 평가가 필요한가</h4>
+      <ul>
+        <li>통증의 원인이 아직 명확하게 진단되지 않은 경우</li>
+        <li>통증이 점점 심해지거나 새로운 증상이 추가되는 경우</li>
+        <li>발열, 체중 감소, 야간 발한 등이 동반되는 경우</li>
+        <li>일상생활이 심각하게 제한되는 경우</li>
+        <li>통증으로 인해 수면, 기분, 사회적 기능에 큰 영향이 있는 경우</li>
+      </ul>
+    </div>
+
+    <div class="summary-box">
+      <h3>이 글의 핵심</h3>
+      <ul>
+        <li>만성 통증은 조직 손상이 없어도 지속될 수 있습니다.</li>
+        <li>중추감작은 척수와 뇌가 과도하게 민감해진 상태로, 만성 통증의 중요한 메커니즘입니다.</li>
+        <li>통증은 신경계가 만들어내는 출력 신호이며, 조직 손상의 단순 반영이 아닙니다.</li>
+        <li>중추감작은 고정된 상태가 아니며, 적절한 접근으로 변화할 수 있습니다.</li>
+        <li>만성 통증은 전문적인 의료 평가와 다학제적 접근이 필요합니다.</li>
+      </ul>
+    </div>
+
+    <div class="limitation-note">
+      <strong>불확실성과 한계:</strong> 중추감작 연구는 아직 발전 중입니다. 모든 만성 통증 환자에게 중추감작이 같은 방식으로 작용하지 않으며, 개인별 차이가 큽니다. 이 글에 소개된 치료 접근들의 효과 크기는 연구마다 다르며, 모든 환자에게 동등하게 효과적이지 않습니다.
+    </div>
+
+    <div class="evidence-box">
+      <h4>📚 참고 문헌</h4>
+      <ul>
+        <li>Woolf CJ. Central sensitization: Implications for the diagnosis and treatment of pain. <em>Pain</em>. 2011;152(3 Suppl):S2-15.</li>
+        <li>Treede RD, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain. <em>Pain</em>. 2019;160(1):19-27.</li>
+        <li>Nijs J, et al. Central sensitization in chronic musculoskeletal pain. <em>Clin Rheumatol</em>. 2011;30(4):465-73.</li>
+        <li>Moseley GL, Butler DS. Fifteen years of explaining pain. <em>J Pain</em>. 2015;16(9):807-13.</li>
+        <li>Loeser JD, Treede RD. The Kyoto protocol of IASP Basic Pain Terminology. <em>Pain</em>. 2008;137(3):473-7.</li>
+      </ul>
+    </div>
+
+    <div class="author-card">
+      <div class="author-avatar">👩‍⚕️</div>
+      <div class="author-info">
+        <h4>Dr.H (함지현)</h4>
+        <div class="creds">함지현 원장, 신경과 전문의 · 연세대학교 의과대학 졸업 · 세브란스병원 신경과 임상강사</div>
+        <p>대한신경과학회 · 대한파킨슨병및이상운동질환학회 · 대한기능의학회 회원. 이 글은 교육 목적으로 작성되었으며, 개인에 대한 의학적 조언을 대체하지 않습니다.</p>
+      </div>
+    </div>
+
+    <div class="related">
+      <h3>관련 글</h3>
+      <div class="related-grid">
+        <a href="/blog/autonomic-dysfunction-symptoms/" class="related-card">
+          <div class="tag">자율신경</div>
+          <h4>자율신경 이상의 증상들</h4>
+        </a>
+        <a href="/blog/dementia-modifiable-risk-factors/" class="related-card">
+          <div class="tag">뇌 건강</div>
+          <h4>치매를 예방할 수 있을까? 수정 가능한 위험인자</h4>
+        </a>
+      </div>
+    </div>
+
+    <div class="sig-block">
+      <p class="sig-main"><strong>Dr.H (함지현)</strong><br>함지현 원장, 신경과 전문의</p>
+      <ul class="sig-creds">
+        <li>연세대학교 의과대학 졸업</li>
+        <li>세브란스병원 신경과 임상강사</li>
+        <li>대한신경과학회 회원</li>
+        <li>대한파킨슨병및이상운동질환학회 회원</li>
+        <li>대한기능의학회 회원</li>
+      </ul>
+      <p class="sig-notice">※ 이 콘텐츠는 교육 목적으로 제공되며, 개인에 대한 의학적 진단 또는 치료 조언을 대체하지 않습니다. 증상이 있으신 경우 담당 의료진과 상담하시기 바랍니다.</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-bottom">
+    <p>© 2026 NervLock. All rights reserved.</p>
+    <p>이 글은 교육 목적으로 제공되며 의학적 조언이 아닙니다.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "headline": "만성 통증과 신경계: 왜 통증은 오래 지속되는가",
+  "description": "만성 통증이 조직 손상 없이도 지속되는 이유를 신경과학으로 설명합니다. 중추감작(Central Sensitization)의 메커니즘, 증상, 치료 접근을 신경과 전문의가 근거 중심으로 해설합니다.",
+  "url": "https://nervlocklab.com/blog/만성통증-중추감작/",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "inLanguage": "ko",
+  "articleSection": "통증·자율신경",
+  "author": {
+    "@type": "Person",
+    "name": "함지현",
+    "jobTitle": "신경과 전문의",
+    "sameAs": ["https://www.instagram.com/dr.hahm_neuro"]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "NervLock Lab",
+    "url": "https://nervlocklab.com"
+  },
+  "medicalAudience": {
+    "@type": "MedicalAudience",
+    "audienceType": "Patient"
+  }
+}
+</script>
+
+</body>
+</html>
