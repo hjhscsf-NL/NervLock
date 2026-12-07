@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W8PLL0TC8P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W8PLL0TC8P');
+</script>
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Neuroscience of Tinnitus: How the Brain Generates Sound | NervLock</title>
+  <meta name="description" content="Tinnitus is not a problem of the ear — it's a problem of the brain. A neurologist explains auditory gain dysregulation, maladaptive cortical plasticity, and evidence-based treatment options including TRT and CBT."/>
+  <link rel="canonical" href="https://nervlocklab.com/blog/tinnitus-neuroscience/"/>
+  <link rel="alternate" hreflang="en" href="https://nervlocklab.com/blog/tinnitus-neuroscience/"/>
+  <link rel="alternate" hreflang="ko" href="https://nervlocklab.com/blog/이명-신경과학/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Neuroscience of Tinnitus: How the Brain Generates Sound"/>
+  <meta property="og:description" content="Auditory gain dysregulation and maladaptive cortical plasticity — the neuroscience behind tinnitus explained by a neurologist."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://nervlocklab.com/blog/tinnitus-neuroscience/"/>
+  <meta property="og:site_name" content="NervLock Lab"/>
+  <meta property="og:locale" content="en_US"/>
+  <meta property="article:published_time" content="2026-12-07"/>
+  <meta property="article:modified_time" content="2026-12-07"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "The Neuroscience of Tinnitus: How the Brain Generates Sound",
+    "description": "Auditory gain dysregulation, maladaptive cortical plasticity, and evidence-based treatment approaches for tinnitus",
+    "url": "https://nervlocklab.com/blog/tinnitus-neuroscience/",
+    "inLanguage": "en",
+    "datePublished": "2026-12-07",
+    "author": {
+      "@type": "Person",
+      "name": "Jeehyun Hahm, M.D.",
+      "jobTitle": "Neurologist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NervLock Lab",
+      "url": "https://nervlocklab.com"
+    },
+    "medicalAudience": {
+      "@type": "MedicalAudience",
+      "audienceType": "Patient"
+    }
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; color: #1a1a2e; background: #fff; font-size: 17px; line-height: 1.7; }
+    a { text-decoration: none; color: inherit; }
+    :root {
+      --navy: #0d2545; --navy2: #163561;
+      --teal: #1a7a6e; --teal2: #22a090;
+      --gold: #b8922a; --gold2: #d4a843;
+      --gray: #f4f6f9; --gray2: #e8ecf2;
+      --muted: #5a6278;
+    }
+
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(13,37,69,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .nav-logo { font-size: 20px; font-weight: 900; color: #fff; white-space: nowrap; }
+    .nav-logo span { color: var(--gold2); }
+    .nav-back { font-size: 14px; color: rgba(255,255,255,0.7); display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+    .nav-back:hover { color: var(--gold2); }
+    .lang-toggle { display: flex; border: 1px solid rgba(255,255,255,0.22); border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+    .lang-btn { padding: 5px 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.5px; color: rgba(255,255,255,0.5); transition: all 0.18s; }
+    .lang-btn + .lang-btn { border-left: 1px solid rgba(255,255,255,0.22); }
+    .lang-btn.active { background: rgba(255,255,255,0.18); color: #fff; }
+
+    .article-wrap { max-width: 760px; margin: 0 auto; padding: 60px 24px 100px; }
+
+    .article-hero { background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); border-radius: 24px; padding: 52px 48px; margin-bottom: 48px; position: relative; overflow: hidden; }
+    .article-hero::before { content: '🔊'; position: absolute; right: 32px; top: 32px; font-size: 80px; opacity: 0.12; }
+    .article-tag { display: inline-flex; align-items: center; gap: 6px; background: rgba(26,122,110,0.3); border: 1px solid rgba(26,122,110,0.5); border-radius: 50px; font-size: 12px; font-weight: 700; color: #6ee7da; padding: 4px 14px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; }
+    .article-title { font-size: clamp(22px, 3.5vw, 34px); font-weight: 900; color: #fff; line-height: 1.3; margin-bottom: 20px; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 20px; }
+    .article-meta-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.65); }
+    .article-meta-item strong { color: rgba(255,255,255,0.9); font-weight: 700; }
+
+    .lang-switch-banner { background: var(--gray); border: 1px solid var(--gray2); border-radius: 14px; padding: 14px 20px; margin-bottom: 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .lang-switch-banner span { font-size: 14px; color: var(--muted); }
+    .lang-switch-link { font-size: 13px; font-weight: 700; color: var(--teal2); border: 1px solid var(--teal2); border-radius: 50px; padding: 6px 16px; transition: all 0.2s; white-space: nowrap; }
+    .lang-switch-link:hover { background: var(--teal2); color: #fff; }
+
+    .abstract { background: linear-gradient(135deg, rgba(26,122,110,0.06), rgba(26,122,110,0.02)); border-left: 4px solid var(--teal2); border-radius: 0 16px 16px 0; padding: 24px 28px; margin-bottom: 48px; }
+    .abstract-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal2); margin-bottom: 10px; }
+    .abstract p { font-size: 15px; color: #2a3a4a; line-height: 1.85; margin: 0; font-style: italic; }
+
+    .article-body h2 { font-size: 24px; font-weight: 900; color: var(--navy); margin: 52px 0 16px; line-height: 1.35; padding-bottom: 12px; border-bottom: 2px solid var(--gray2); }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-size: 19px; font-weight: 800; color: var(--navy2); margin: 36px 0 12px; }
+    .article-body p { font-size: 16px; color: #2a2a3e; line-height: 1.95; margin-bottom: 20px; }
+    .article-body ul, .article-body ol { padding-left: 24px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .article-body li { font-size: 15px; color: #3a3a50; line-height: 1.75; }
+    .article-body strong { color: var(--navy); }
+
+    .evidence-box { background: var(--gray); border: 1px solid var(--gray2); border-radius: 16px; padding: 22px 26px; margin: 32px 0; }
+    .evidence-box-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+    .evidence-box ul { padding-left: 0; list-style: none; gap: 8px; }
+    .evidence-box li { font-size: 13px; color: var(--muted); line-height: 1.65; padding-left: 18px; position: relative; }
+    .evidence-box li::before { content: '→'; position: absolute; left: 0; color: var(--teal2); font-weight: 700; }
+
+    .callout { background: linear-gradient(135deg, rgba(13,37,69,0.04), rgba(13,37,69,0.02)); border: 1px solid rgba(13,37,69,0.12); border-radius: 16px; padding: 24px 28px; margin: 36px 0; }
+    .callout-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--navy); margin-bottom: 10px; }
+    .callout p { font-size: 15px; color: #2a2a3e; line-height: 1.8; margin: 0; }
+
+    .myth-fact { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 32px 0; }
+    .myth-box, .fact-box { border-radius: 14px; padding: 20px 22px; }
+    .myth-box { background: rgba(180,30,30,0.05); border: 1px solid rgba(180,30,30,0.15); }
+    .fact-box { background: rgba(26,122,110,0.05); border: 1px solid rgba(26,122,110,0.2); }
+    .myth-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #c0392b; margin-bottom: 8px; }
+    .fact-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); margin-bottom: 8px; }
+    .myth-box p, .fact-box p { font-size: 14px; line-height: 1.65; margin: 0; }
+
+    .redflag-box { background: linear-gradient(135deg, rgba(180,30,30,0.05), rgba(180,30,30,0.02)); border: 1px solid rgba(180,30,30,0.18); border-radius: 16px; padding: 22px 26px; margin: 32px 0; }
+    .redflag-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #c0392b; margin-bottom: 12px; }
+    .redflag-box ul { padding-left: 0; list-style: none; gap: 8px; }
+    .redflag-box li { font-size: 14px; color: #5a2020; line-height: 1.65; padding-left: 20px; position: relative; }
+    .redflag-box li::before { content: '⚠'; position: absolute; left: 0; font-size: 13px; }
+
+    .treatment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 28px 0; }
+    .treatment-card { background: #fff; border: 1px solid var(--gray2); border-radius: 14px; padding: 20px; }
+    .treatment-card-title { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .treatment-card-level { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 50px; margin-bottom: 10px; }
+    .level-a { background: rgba(26,122,110,0.12); color: var(--teal); }
+    .level-b { background: rgba(184,146,42,0.12); color: var(--gold); }
+    .level-c { background: rgba(90,98,120,0.12); color: var(--muted); }
+    .treatment-card p { font-size: 13px; color: var(--muted); line-height: 1.65; margin: 0; }
+
+    .author-card { background: var(--gray); border: 1px solid var(--gray2); border-radius: 20px; padding: 28px 32px; margin: 60px 0 40px; display: flex; gap: 22px; align-items: flex-start; }
+    .author-avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--navy), var(--teal)); display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+    .author-name { font-size: 17px; font-weight: 900; color: var(--navy); margin-bottom: 2px; }
+    .author-title { font-size: 13px; color: var(--teal); font-weight: 700; margin-bottom: 10px; }
+    .author-creds { font-size: 13px; color: var(--muted); line-height: 1.7; }
+
+    .related { background: var(--gray); border-radius: 20px; padding: 32px; margin: 60px 0; }
+    .related-title { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 20px; letter-spacing: 0.5px; text-transform: uppercase; }
+    .related-links { display: flex; flex-direction: column; gap: 12px; }
+    .related-link { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: #fff; border-radius: 12px; border: 1px solid var(--gray2); transition: border-color 0.2s; }
+    .related-link:hover { border-color: var(--teal2); }
+    .related-link-icon { font-size: 22px; flex-shrink: 0; }
+    .related-link-text { font-size: 14px; font-weight: 700; color: var(--navy); }
+    .related-link-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .sig-block { border-top: 2px solid var(--gray2); padding-top: 32px; margin-top: 60px; }
+    .sig-name { font-size: 18px; font-weight: 900; color: var(--navy); margin-bottom: 4px; }
+    .sig-title { font-size: 14px; color: var(--teal); font-weight: 700; margin-bottom: 16px; }
+    ul.sig-creds { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
+    ul.sig-creds li { font-size: 13px; color: var(--muted); padding-left: 16px; position: relative; }
+    ul.sig-creds li::before { content: '·'; position: absolute; left: 4px; color: var(--teal2); font-weight: 900; }
+    .sig-notice { font-size: 12px; color: #9aa0b2; line-height: 1.7; border-top: 1px solid var(--gray2); padding-top: 16px; }
+
+    footer { background: var(--navy); color: rgba(255,255,255,0.6); text-align: center; padding: 32px 24px; font-size: 13px; line-height: 1.8; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 600px) {
+      .article-hero { padding: 36px 24px; }
+      .article-wrap { padding: 40px 16px 80px; }
+      .author-card { flex-direction: column; }
+      .myth-fact { grid-template-columns: 1fr; }
+      .treatment-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/en/" class="nav-logo">Nerv<span>Lock</span></a>
+    <a href="/en/blog/" class="nav-back">← Medical Blog</a>
+    <div class="lang-toggle">
+      <a href="/blog/이명-신경과학/" class="lang-btn">KR</a>
+      <a href="/blog/tinnitus-neuroscience/" class="lang-btn active">EN</a>
+    </div>
+  </div>
+</nav>
+
+<div class="article-wrap">
+
+  <!-- HERO -->
+  <div class="article-hero">
+    <div class="article-tag">Auditory Neuroscience</div>
+    <h1 class="article-title">The Neuroscience of Tinnitus:<br>How the Brain Generates Sound</h1>
+    <div class="article-meta">
+      <div class="article-meta-item">✍️ <strong>Jeehyun Hahm, M.D.</strong></div>
+      <div class="article-meta-item">📅 <strong>December 7, 2026</strong></div>
+      <div class="article-meta-item">⏱ <strong>10 min read</strong></div>
+    </div>
+  </div>
+
+  <!-- LANG SWITCH -->
+  <div class="lang-switch-banner">
+    <span>🌐 이 글의 한국어 버전이 있습니다</span>
+    <a href="/blog/이명-신경과학/" class="lang-switch-link">한국어로 읽기 →</a>
+  </div>
+
+  <!-- ABSTRACT -->
+  <div class="abstract">
+    <div class="abstract-label">Clinical Summary</div>
+    <p>Tinnitus — the perception of sound without an external source — is primarily a central nervous system phenomenon, not a peripheral auditory disorder. Maladaptive neuroplasticity in the auditory cortex and dysregulation of auditory gain are the dominant mechanisms. This article examines the neuroscience of tinnitus generation, its clinical classification, and the evidence hierarchy for current treatment modalities.</p>
+  </div>
+
+  <div class="article-body">
+
+    <h2>Rethinking Tinnitus: A Central Nervous System Problem</h2>
+
+    <p>A substantial proportion of tinnitus patients present with audiograms within the normal range. This clinical observation carries significant mechanistic implications: conceptualizing tinnitus as a pure peripheral auditory disorder is scientifically insufficient. Modern auditory neuroscience has reframed tinnitus as primarily a <strong>disorder of central auditory processing</strong>.</p>
+
+    <p>The prevailing model centers on <strong>central gain dysregulation</strong>. When peripheral auditory input is reduced — whether through noise exposure, aging, or ototoxic medication — the central auditory system compensates by upregulating its own excitability. This homeostatic response, while adaptive in principle, can lead to spontaneous firing in the auditory cortex in the absence of external sound. The brain interprets this aberrant activity as auditory percepts: tinnitus.</p>
+
+    <div class="myth-fact">
+      <div class="myth-box">
+        <div class="myth-label">Common Misconception</div>
+        <p>"Tinnitus means something is physically wrong with my ear."</p>
+      </div>
+      <div class="fact-box">
+        <div class="fact-label">Neuroscience Evidence</div>
+        <p>In most cases, tinnitus reflects reorganization in the central auditory pathways — not ongoing structural damage in the ear itself.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">Key Concept</div>
+      <p><strong>Auditory Gain</strong> refers to the amplification level across the auditory pathway. Under normal conditions, central gain is calibrated to match peripheral input. In tinnitus, this calibration fails: central gain is upregulated beyond what peripheral input warrants, generating spontaneous auditory activity that the brain registers as sound.</p>
+    </div>
+
+    <h3>Tonotopic Map Reorganization in the Auditory Cortex</h3>
+
+    <p>The auditory cortex is organized tonotopically — neurons are arranged by their characteristic frequency, forming a spatial map of the auditory spectrum. When input at a specific frequency is chronically reduced, the cortical neurons previously tuned to that frequency begin responding to adjacent frequencies. This process, termed <strong>cortical remapping</strong>, is a form of maladaptive plasticity.</p>
+
+    <p>The clinical observation that tinnitus pitch typically falls within the frequency range of the patient's hearing loss strongly supports this model. The tinnitus percept essentially represents the auditory cortex attempting to "fill in" missing spectral information with self-generated activity.</p>
+
+    <div class="evidence-box">
+      <div class="evidence-box-label">Supporting Research</div>
+      <ul>
+        <li>Eggermont JJ (2015). Animal models of spontaneous activity in the impaired auditory system. <em>Front Neural Circuits.</em> — Demonstrated increased spontaneous firing rates in auditory cortex following noise-induced damage</li>
+        <li>De Ridder D et al. (2021). Tinnitus and the triple network model. <em>Prog Brain Res.</em> — Extended the model beyond auditory cortex to frontoparietal networks</li>
+        <li>Shore SE et al. (2016). Cochlear hair cell loss leads to decreased GABAergic inhibition in dorsal cochlear nucleus. <em>J Neurosci.</em> — Mechanistic link between peripheral loss and central disinhibition</li>
+      </ul>
+    </div>
+
+    <h2>Clinical Classification: Not All Tinnitus Is the Same</h2>
+
+    <p>Tinnitus is a symptom, not a diagnosis. Clinical management begins with accurate classification, as the underlying etiology and appropriate workup differ substantially between subtypes.</p>
+
+    <h3>Pulsatile Tinnitus</h3>
+
+    <p>Pulsatile tinnitus is synchronized with the heartbeat, typically perceived as a rhythmic whooshing or throbbing. It arises from turbulent blood flow or pressure transmission from vascular structures adjacent to the cochlea or temporal bone. Causes include <strong>idiopathic intracranial hypertension</strong>, dural arteriovenous fistulas, carotid artery stenosis, glomus tumors, and sigmoid sinus diverticula.</p>
+
+    <p>Pulsatile tinnitus mandates vascular imaging — MRI/MRA or CT angiography — to exclude potentially serious structural pathology. It should never be managed as routine subjective tinnitus without structural evaluation.</p>
+
+    <h3>Non-Pulsatile (Subjective) Tinnitus</h3>
+
+    <p>The vast majority of clinical tinnitus presentations are non-pulsatile: a constant or fluctuating high-pitched tone, hiss, or hum. Principal antecedents include noise-induced hearing loss, presbycusis, sudden sensorineural hearing loss sequelae, and ototoxic medications (aminoglycosides, platinum-based chemotherapeutics, high-dose loop diuretics, some NSAIDs). The central gain dysregulation model described above applies predominantly to this subtype.</p>
+
+    <div class="redflag-box">
+      <div class="redflag-label">Red Flags Requiring Urgent Evaluation</div>
+      <ul>
+        <li><strong>Unilateral tinnitus</strong> — asymmetric presentation warrants evaluation for acoustic neuroma (vestibular schwannoma), cholesteatoma, or vascular anomaly</li>
+        <li><strong>Concurrent sudden sensorineural hearing loss</strong> — hearing loss developing over hours to days with tinnitus requires urgent treatment; prognosis is time-dependent (72-hour window)</li>
+        <li><strong>Pulsatile character</strong> — requires vascular imaging before any empirical treatment</li>
+        <li><strong>Associated neurological signs</strong> — vertigo, diplopia, dysphagia, facial numbness, or focal weakness alongside tinnitus requires urgent CNS evaluation</li>
+        <li><strong>Rapid change in character or severity</strong> — new quality or abrupt worsening of a previously stable tinnitus</li>
+      </ul>
+    </div>
+
+    <h2>The Sleep-Tinnitus Interface: Disinhibition at Night</h2>
+
+    <p>A common complaint among tinnitus patients is that the ringing intensifies at night or upon lying down to sleep. This is not merely subjective — it has a neurophysiological basis that is well characterized.</p>
+
+    <p>During waking hours, the auditory system is continuously engaged by environmental acoustic stimuli. These signals partially suppress tinnitus perception through <strong>acoustic masking</strong>. As ambient noise disappears at bedtime, the tinnitus signal becomes relatively louder in the absence of competition.</p>
+
+    <p>The more mechanistically important factor is the reduction in <strong>descending inhibitory control</strong> during sleep onset. The corticofugal inhibitory pathways that modulate subcortical auditory processing during wakefulness become less active, permitting increased spontaneous firing in the inferior colliculus and auditory cortex. This bidirectional relationship — tinnitus disrupting sleep architecture, sleep disruption worsening tinnitus — represents a clinically significant cycle requiring direct therapeutic attention.</p>
+
+    <div class="evidence-box">
+      <div class="evidence-box-label">Sleep-Tinnitus Research</div>
+      <ul>
+        <li>Cronlein T et al. (2016). Insomnia in patients with tinnitus. <em>Prog Brain Res.</em> — High prevalence of comorbid insomnia; bidirectional relationship documented</li>
+        <li>Hallam RS et al. (1988). Psychological aspects of tinnitus. Contributions to Medical Psychology — Foundational model of habituation failure in tinnitus distress</li>
+        <li>Norea AJ & Møller AR — Central sensitization and descending inhibition models in tinnitus chronification</li>
+      </ul>
+    </div>
+
+    <h2>Treatment: Retraining the Brain, Not Silencing the Ear</h2>
+
+    <p>No pharmacological agent has demonstrated consistent efficacy in eliminating tinnitus. This reflects the pathophysiology rather than a therapeutic gap: since tinnitus arises from central nervous system reorganization, treatments that act exclusively on the cochlea have limited mechanistic rationale for the majority of patients.</p>
+
+    <p>Evidence-based treatment targets <strong>how the brain processes and responds to the tinnitus signal</strong>, rather than the signal itself.</p>
+
+    <div class="treatment-grid">
+      <div class="treatment-card">
+        <div class="treatment-card-title">Tinnitus Retraining Therapy (TRT)</div>
+        <span class="treatment-card-level level-a">Evidence Level A</span>
+        <p>Combines broadband sound generators with directive counseling. Goal: reclassify the tinnitus signal as neurally neutral, reducing limbic and autonomic activation. Based on Jastreboff's neurophysiological model. 12–18 month course; well-supported by prospective data.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">Cognitive Behavioral Therapy (CBT)</div>
+        <span class="treatment-card-level level-a">Evidence Level A</span>
+        <p>Targets the cognitive and emotional response to tinnitus rather than the percept itself. Reduces catastrophization, attention bias, and hypervigilance. Meta-analyses demonstrate significant improvements in tinnitus-related distress and quality of life. Strongest evidence base of any psychological intervention.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">Sound Therapy</div>
+        <span class="treatment-card-level level-b">Evidence Level B</span>
+        <p>Uses acoustic stimuli near the tinnitus frequency to modulate auditory cortex activity. Modalities include notched music therapy, broadband noise, and customized acoustic stimulation. Most effective when integrated within TRT protocols rather than used in isolation.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">Repetitive TMS (rTMS)</div>
+        <span class="treatment-card-level level-c">Evidence Level C</span>
+        <p>Targets aberrant excitability in auditory cortex and frontoparietal networks. Some RCTs show short-term benefit; effect durability and optimal protocols remain unclear. Not currently established as standard of care; largely investigational.</p>
+      </div>
+    </div>
+
+    <h3>Hearing Amplification in Tinnitus with Comorbid Hearing Loss</h3>
+
+    <p>When tinnitus co-occurs with sensorineural hearing loss — which is frequent — hearing aids serve a mechanistically distinct function beyond simple amplification. By restoring peripheral auditory input, amplification reduces the compensatory upregulation of central gain. Properly fitted hearing aids can attenuate tinnitus awareness by normalizing the gain dysregulation that generated the tinnitus in the first place. Audiological assessment is therefore a priority component of the tinnitus evaluation, not an optional add-on.</p>
+
+    <div class="callout">
+      <div class="callout-label">Clinical Takeaway</div>
+      <p>The therapeutic goal in tinnitus is not sound elimination — it is <strong>habituation</strong>: a process by which the brain reclassifies the tinnitus signal as non-threatening, progressively withdrawing attentional and limbic resources from it. When this occurs, tinnitus may remain audible but ceases to dominate conscious experience or quality of life. This is a neurologically achievable outcome, supported by the mechanisms underlying TRT and CBT.</p>
+    </div>
+
+    <!-- AUTHOR CARD -->
+    <div class="author-card">
+      <div class="author-avatar">🧠</div>
+      <div>
+        <div class="author-name">Jeehyun Hahm, M.D.</div>
+        <div class="author-title">Claire Hahm, M.D. — Neurologist</div>
+        <div class="author-creds">Graduate of Yonsei University College of Medicine · Former Assistant Professor of Clinical Research, Severance Hospital · Member, Korean Neurological Association</div>
+      </div>
+    </div>
+
+    <!-- RELATED POSTS -->
+    <div class="related">
+      <div class="related-title">Related Articles</div>
+      <div class="related-links">
+        <a href="/blog/chronic-pain-central-sensitization/" class="related-link">
+          <div class="related-link-icon">🧩</div>
+          <div>
+            <div class="related-link-text">Chronic Pain and the Nervous System: The Science of Central Sensitization</div>
+            <div class="related-link-sub">How the brain amplifies pain signals long after tissue heals</div>
+          </div>
+        </a>
+        <a href="/blog/dementia-modifiable-risk-factors/" class="related-link">
+          <div class="related-link-icon">🧠</div>
+          <div>
+            <div class="related-link-text">Dementia's Modifiable Risk Factors</div>
+            <div class="related-link-sub">What neuroscience says about preserving brain health</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /.article-body -->
+
+  <!-- SIG BLOCK -->
+  <div class="sig-block">
+    <div class="sig-name">Jeehyun Hahm, M.D.</div>
+    <div class="sig-title">Claire Hahm, M.D. — Neurologist</div>
+    <ul class="sig-creds">
+      <li>Graduate of Yonsei University College of Medicine</li>
+      <li>Former Assistant Professor of Clinical Research, Severance Hospital</li>
+      <li>Member, Korean Neurological Association</li>
+      <li>Member, Korean Parkinson's Disease and Movement Disorder Society</li>
+      <li>Member, Korean Society of Functional Medicine</li>
+    </ul>
+    <p class="sig-notice">This article is written for educational purposes and does not constitute medical advice. If you are experiencing tinnitus, please consult a neurologist or otolaryngologist for a clinical evaluation.</p>
+  </div>
+
+</div><!-- /.article-wrap -->
+
+<footer>
+  <p>© 2026 NervLock Lab · <a href="/en/">English Home</a> · <a href="/en/blog/">Medical Blog</a> · <a href="/">한국어</a></p>
+  <p style="margin-top:8px; font-size:12px;">Content on this site is for educational purposes only and does not constitute medical advice.</p>
+</footer>
+
+</body>
+</html>

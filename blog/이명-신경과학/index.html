@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W8PLL0TC8P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W8PLL0TC8P');
+</script>
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>이명의 신경과학: 뇌가 소리를 만드는 방식 | NervLock</title>
+  <meta name="description" content="이명은 귀의 문제가 아니라 뇌의 문제입니다. 청각 피질의 신경 가소성과 청각 이득(Auditory Gain) 메커니즘, 임상 분류, TRT·CBT 치료 근거를 신경과 전문의가 설명합니다."/>
+  <link rel="canonical" href="https://nervlocklab.com/blog/이명-신경과학/"/>
+  <link rel="alternate" hreflang="ko" href="https://nervlocklab.com/blog/이명-신경과학/"/>
+  <link rel="alternate" hreflang="en" href="https://nervlocklab.com/blog/tinnitus-neuroscience/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="이명의 신경과학: 뇌가 소리를 만드는 방식"/>
+  <meta property="og:description" content="청각 피질의 신경 가소성과 Auditory Gain — 이명이 생기는 뇌과학적 메커니즘을 신경과 전문의가 근거 중심으로 해설합니다."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://nervlocklab.com/blog/이명-신경과학/"/>
+  <meta property="og:site_name" content="NervLock Lab"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <meta property="article:published_time" content="2026-12-07"/>
+  <meta property="article:modified_time" content="2026-12-07"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "이명의 신경과학: 뇌가 소리를 만드는 방식",
+    "description": "청각 피질의 신경 가소성과 Auditory Gain 메커니즘으로 보는 이명의 발생 원리, 임상 분류, 치료 근거",
+    "url": "https://nervlocklab.com/blog/이명-신경과학/",
+    "inLanguage": "ko",
+    "datePublished": "2026-12-07",
+    "author": {
+      "@type": "Person",
+      "name": "함지현",
+      "jobTitle": "신경과 전문의"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NervLock Lab",
+      "url": "https://nervlocklab.com"
+    },
+    "medicalAudience": {
+      "@type": "MedicalAudience",
+      "audienceType": "Patient"
+    }
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif; color: #1a1a2e; background: #fff; font-size: 17px; line-height: 1.7; }
+    a { text-decoration: none; color: inherit; }
+    :root {
+      --navy: #0d2545; --navy2: #163561;
+      --teal: #1a7a6e; --teal2: #22a090;
+      --gold: #b8922a; --gold2: #d4a843;
+      --gray: #f4f6f9; --gray2: #e8ecf2;
+      --muted: #5a6278;
+    }
+
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(13,37,69,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-inner { max-width: 900px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .nav-logo { font-size: 20px; font-weight: 900; color: #fff; white-space: nowrap; }
+    .nav-logo span { color: var(--gold2); }
+    .nav-back { font-size: 14px; color: rgba(255,255,255,0.7); display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+    .nav-back:hover { color: var(--gold2); }
+    .lang-toggle { display: flex; border: 1px solid rgba(255,255,255,0.22); border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+    .lang-btn { padding: 5px 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.5px; color: rgba(255,255,255,0.5); transition: all 0.18s; }
+    .lang-btn + .lang-btn { border-left: 1px solid rgba(255,255,255,0.22); }
+    .lang-btn.active { background: rgba(255,255,255,0.18); color: #fff; }
+
+    .article-wrap { max-width: 760px; margin: 0 auto; padding: 60px 24px 100px; }
+
+    .article-hero { background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); border-radius: 24px; padding: 52px 48px; margin-bottom: 48px; position: relative; overflow: hidden; }
+    .article-hero::before { content: '🔊'; position: absolute; right: 32px; top: 32px; font-size: 80px; opacity: 0.12; }
+    .article-tag { display: inline-flex; align-items: center; gap: 6px; background: rgba(26,122,110,0.3); border: 1px solid rgba(26,122,110,0.5); border-radius: 50px; font-size: 12px; font-weight: 700; color: #6ee7da; padding: 4px 14px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px; }
+    .article-title { font-size: clamp(22px, 3.5vw, 34px); font-weight: 900; color: #fff; line-height: 1.3; margin-bottom: 20px; }
+    .article-meta { display: flex; flex-wrap: wrap; gap: 20px; }
+    .article-meta-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.65); }
+    .article-meta-item strong { color: rgba(255,255,255,0.9); font-weight: 700; }
+
+    .lang-switch-banner { background: var(--gray); border: 1px solid var(--gray2); border-radius: 14px; padding: 14px 20px; margin-bottom: 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .lang-switch-banner span { font-size: 14px; color: var(--muted); }
+    .lang-switch-link { font-size: 13px; font-weight: 700; color: var(--teal2); border: 1px solid var(--teal2); border-radius: 50px; padding: 6px 16px; transition: all 0.2s; white-space: nowrap; }
+    .lang-switch-link:hover { background: var(--teal2); color: #fff; }
+
+    .abstract { background: linear-gradient(135deg, rgba(26,122,110,0.06), rgba(26,122,110,0.02)); border-left: 4px solid var(--teal2); border-radius: 0 16px 16px 0; padding: 24px 28px; margin-bottom: 48px; }
+    .abstract-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal2); margin-bottom: 10px; }
+    .abstract p { font-size: 15px; color: #2a3a4a; line-height: 1.85; margin: 0; font-style: italic; }
+
+    .article-body h2 { font-size: 24px; font-weight: 900; color: var(--navy); margin: 52px 0 16px; line-height: 1.35; padding-bottom: 12px; border-bottom: 2px solid var(--gray2); }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-size: 19px; font-weight: 800; color: var(--navy2); margin: 36px 0 12px; }
+    .article-body p { font-size: 16px; color: #2a2a3e; line-height: 1.95; margin-bottom: 20px; }
+    .article-body ul, .article-body ol { padding-left: 24px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .article-body li { font-size: 15px; color: #3a3a50; line-height: 1.75; }
+    .article-body strong { color: var(--navy); }
+
+    .evidence-box { background: var(--gray); border: 1px solid var(--gray2); border-radius: 16px; padding: 22px 26px; margin: 32px 0; }
+    .evidence-box-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+    .evidence-box ul { padding-left: 0; list-style: none; gap: 8px; }
+    .evidence-box li { font-size: 13px; color: var(--muted); line-height: 1.65; padding-left: 18px; position: relative; }
+    .evidence-box li::before { content: '→'; position: absolute; left: 0; color: var(--teal2); font-weight: 700; }
+
+    .callout { background: linear-gradient(135deg, rgba(13,37,69,0.04), rgba(13,37,69,0.02)); border: 1px solid rgba(13,37,69,0.12); border-radius: 16px; padding: 24px 28px; margin: 36px 0; }
+    .callout-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--navy); margin-bottom: 10px; }
+    .callout p { font-size: 15px; color: #2a2a3e; line-height: 1.8; margin: 0; }
+
+    .redflag-box { background: linear-gradient(135deg, rgba(180,30,30,0.05), rgba(180,30,30,0.02)); border: 1px solid rgba(180,30,30,0.18); border-radius: 16px; padding: 22px 26px; margin: 32px 0; }
+    .redflag-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #c0392b; margin-bottom: 12px; }
+    .redflag-box ul { padding-left: 0; list-style: none; gap: 8px; }
+    .redflag-box li { font-size: 14px; color: #5a2020; line-height: 1.65; padding-left: 20px; position: relative; }
+    .redflag-box li::before { content: '⚠'; position: absolute; left: 0; font-size: 13px; }
+
+    .treatment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 28px 0; }
+    .treatment-card { background: #fff; border: 1px solid var(--gray2); border-radius: 14px; padding: 20px; }
+    .treatment-card-title { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .treatment-card-level { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 50px; margin-bottom: 10px; }
+    .level-a { background: rgba(26,122,110,0.12); color: var(--teal); }
+    .level-b { background: rgba(184,146,42,0.12); color: var(--gold); }
+    .level-c { background: rgba(90,98,120,0.12); color: var(--muted); }
+    .treatment-card p { font-size: 13px; color: var(--muted); line-height: 1.65; margin: 0; }
+
+    .author-card { background: var(--gray); border: 1px solid var(--gray2); border-radius: 20px; padding: 28px 32px; margin: 60px 0 40px; display: flex; gap: 22px; align-items: flex-start; }
+    .author-avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--navy), var(--teal)); display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+    .author-name { font-size: 17px; font-weight: 900; color: var(--navy); margin-bottom: 2px; }
+    .author-title { font-size: 13px; color: var(--teal); font-weight: 700; margin-bottom: 10px; }
+    .author-creds { font-size: 13px; color: var(--muted); line-height: 1.7; }
+
+    .related { background: var(--gray); border-radius: 20px; padding: 32px; margin: 60px 0; }
+    .related-title { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 20px; letter-spacing: 0.5px; text-transform: uppercase; }
+    .related-links { display: flex; flex-direction: column; gap: 12px; }
+    .related-link { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: #fff; border-radius: 12px; border: 1px solid var(--gray2); transition: border-color 0.2s; }
+    .related-link:hover { border-color: var(--teal2); }
+    .related-link-icon { font-size: 22px; flex-shrink: 0; }
+    .related-link-text { font-size: 14px; font-weight: 700; color: var(--navy); }
+    .related-link-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .sig-block { border-top: 2px solid var(--gray2); padding-top: 32px; margin-top: 60px; }
+    .sig-name { font-size: 18px; font-weight: 900; color: var(--navy); margin-bottom: 4px; }
+    .sig-title { font-size: 14px; color: var(--teal); font-weight: 700; margin-bottom: 16px; }
+    ul.sig-creds { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
+    ul.sig-creds li { font-size: 13px; color: var(--muted); padding-left: 16px; position: relative; }
+    ul.sig-creds li::before { content: '·'; position: absolute; left: 4px; color: var(--teal2); font-weight: 900; }
+    .sig-notice { font-size: 12px; color: #9aa0b2; line-height: 1.7; border-top: 1px solid var(--gray2); padding-top: 16px; }
+
+    footer { background: var(--navy); color: rgba(255,255,255,0.6); text-align: center; padding: 32px 24px; font-size: 13px; line-height: 1.8; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 600px) {
+      .article-hero { padding: 36px 24px; }
+      .article-wrap { padding: 40px 16px 80px; }
+      .author-card { flex-direction: column; }
+      .treatment-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Nerv<span>Lock</span></a>
+    <a href="/blog/" class="nav-back">← 의학 블로그</a>
+    <div class="lang-toggle">
+      <a href="/blog/이명-신경과학/" class="lang-btn active">KR</a>
+      <a href="/blog/tinnitus-neuroscience/" class="lang-btn">EN</a>
+    </div>
+  </div>
+</nav>
+
+<div class="article-wrap">
+
+  <!-- HERO -->
+  <div class="article-hero">
+    <div class="article-tag">청각 신경과학</div>
+    <h1 class="article-title">이명의 신경과학:<br>뇌가 소리를 만드는 방식</h1>
+    <div class="article-meta">
+      <div class="article-meta-item">✍️ <strong>Dr.H (함지현)</strong></div>
+      <div class="article-meta-item">📅 <strong>2026.12.07</strong></div>
+      <div class="article-meta-item">⏱ <strong>약 10분</strong></div>
+    </div>
+  </div>
+
+  <!-- LANG SWITCH -->
+  <div class="lang-switch-banner">
+    <span>🌐 이 글의 영문판이 있습니다 (독립적인 영문 콘텐츠)</span>
+    <a href="/blog/tinnitus-neuroscience/" class="lang-switch-link">Read in English →</a>
+  </div>
+
+  <!-- ABSTRACT -->
+  <div class="abstract">
+    <div class="abstract-label">핵심 요약</div>
+    <p>이명은 외부 소리 없이 소리가 들리는 현상이지만, 그 원인은 귀가 아니라 뇌에 있습니다. 청각 피질의 비정상적인 신경 가소성과 청각 이득(Auditory Gain) 조절 실패가 핵심 메커니즘이며, 이는 단순한 귀 질환이 아닌 중추 신경계 수준의 재편성을 의미합니다. 이 글은 이명의 발생 원리를 신경과학적으로 해설하고, 임상 분류와 현재 가장 근거 수준이 높은 치료법의 작용 기전을 다룹니다.</p>
+  </div>
+
+  <div class="article-body">
+
+    <h2>이명은 귀에서 시작하지 않는다</h2>
+
+    <p>이명(耳鳴, Tinnitus)을 가진 환자의 상당수는 정밀 청력 검사에서 정상 범위 결과를 받습니다. 이 사실은 중요한 임상적 함의를 담고 있습니다. 이명을 순수하게 말초 청각계(귀)의 문제로 보는 관점은 이미 현대 신경과학에서 불완전한 모델로 간주됩니다.</p>
+
+    <p>현재 가장 유력한 모델은 <strong>중추 청각 시스템의 재편성(Central Auditory Reorganization)</strong>입니다. 소음 노출, 노화, 외상 등에 의해 말초 청각 입력이 감소하면, 뇌의 청각 피질은 이 입력 감소를 보상하기 위해 자체적인 흥분성을 높입니다. 이 과정에서 외부 소리 없이도 청각 피질이 자발적으로 발화(spontaneous firing)하게 되고, 뇌는 이를 "소리"로 해석합니다.</p>
+
+    <div class="callout">
+      <div class="callout-label">핵심 개념</div>
+      <p><strong>청각 이득(Auditory Gain)</strong>이란 청각 경로의 증폭 수준을 의미합니다. 정상적인 청각 시스템에서는 말초 입력에 맞게 중추 이득이 자동 조정됩니다. 이명 환자에서는 이 조절이 과도하게 상향 보정되어, 본래 "신호 없음"에 해당하는 상태에서도 청각 피질이 반응하게 됩니다.</p>
+    </div>
+
+    <h3>청각 피질의 신경 가소성: 지도가 바뀐다</h3>
+
+    <p>청각 피질은 주파수별로 조직화된 지도(tonotopic map)를 가지고 있습니다. 특정 주파수의 청각 입력이 지속적으로 감소하면, 그 주파수에 대응하던 피질 영역은 인접 주파수에 반응하도록 재편됩니다. 이 과정을 <strong>피질 재조직화(cortical remapping)</strong>라고 합니다.</p>
+
+    <p>이명의 주파수가 대부분 청력 손실이 발생한 주파수 범위와 일치한다는 임상 관찰은 이 모델을 강력하게 지지합니다. 즉, 이명은 청각 피질이 "잃어버린 입력"을 채우려는 과정에서 발생하는 비정상적인 활동 패턴입니다.</p>
+
+    <div class="evidence-box">
+      <div class="evidence-box-label">관련 연구 근거</div>
+      <ul>
+        <li>Eggermont JJ (2015). Animal models of spontaneous activity in the healthy and impaired auditory system. <em>Front Neural Circuits.</em> — 소음 손상 후 청각 피질의 자발 발화율 증가 확인</li>
+        <li>De Ridder D et al. (2021). Tinnitus and the triple network model. <em>Prog Brain Res.</em> — 청각 피질 외 전두두정엽 네트워크의 관여</li>
+        <li>Shore SE et al. (2016). Cochlear hair cell loss leads to increased GABA. <em>J Neurosci.</em> — 말초 손상 후 중추 억제 감소 메커니즘</li>
+      </ul>
+    </div>
+
+    <h2>이명은 하나가 아니다: 임상적 분류</h2>
+
+    <p>이명은 단일 질환이 아니라 <strong>증상(symptom)</strong>입니다. 임상에서는 발생 메커니즘과 양상에 따라 크게 두 가지로 구분합니다.</p>
+
+    <h3>박동성 이명(Pulsatile Tinnitus)</h3>
+
+    <p>심박동과 동기화되어 "쿵쿵", "쒸쒸" 소리가 들리는 형태입니다. 대부분 혈관 구조물(경동맥, 경정맥, 경막 동정맥루)이 원인이며, 경우에 따라 두개강내 고혈압, 혈관 종양, 경동맥 협착이 배경에 있을 수 있습니다. 이 유형은 반드시 영상 검사(MRI/MRA 또는 CT angiography)로 구조적 원인을 배제해야 하며, 단순한 "이명"으로 간과하면 안 됩니다.</p>
+
+    <h3>비박동성 이명(Non-pulsatile Tinnitus)</h3>
+
+    <p>지속적인 삐 소리, 윙 소리, 귀울림 형태로 환자가 경험하는 대부분의 이명이 여기에 해당합니다. 소음 노출, 노화성 난청(presbycusis), 이독성 약물, 돌발성 난청 후유증이 주요 선행 요인이며, 이미 설명한 중추 청각 재편성 모델이 주된 발생 기전입니다.</p>
+
+    <div class="redflag-box">
+      <div class="redflag-label">즉각적 평가가 필요한 이명 — Red Flags</div>
+      <ul>
+        <li><strong>편측성 이명</strong> — 양측이 아닌 한쪽에서만 들리는 이명은 청신경 종양(acoustic neuroma), 중이염, 내이 혈관 기형 가능성을 배제해야 합니다</li>
+        <li><strong>돌발성 난청과 동반</strong> — 갑자기 발생한 청력 저하와 이명이 함께 있는 경우, 72시간 이내 치료가 예후에 결정적입니다</li>
+        <li><strong>박동성 이명</strong> — 혈관성 원인 감별을 위해 영상 검사 필요</li>
+        <li><strong>신경학적 증상 동반</strong> — 어지럼, 복시, 연하 장애, 안면 감각 이상이 동반되면 중추 병변 가능성 배제 필수</li>
+        <li><strong>급격한 악화</strong> — 갑자기 이명이 심해지거나 성질이 바뀌는 경우</li>
+      </ul>
+    </div>
+
+    <h2>수면과 이명: 억제 소실의 신경생리학</h2>
+
+    <p>이명 환자의 상당수가 "낮에는 괜찮은데 밤에 잠자리에 들면 더 심해진다"고 호소합니다. 이 현상은 주관적인 느낌이 아니라 신경생리학적으로 설명됩니다.</p>
+
+    <p>깨어 있는 동안 우리는 환경 소음, 대화, 음악 등 외부 청각 자극에 지속적으로 노출되며, 이 자극들이 이명 신호를 부분적으로 차단(masking)합니다. 취침 시 외부 자극이 사라지면 이명은 상대적으로 더 선명하게 지각됩니다.</p>
+
+    <p>더 중요한 것은 <strong>수면 중 뇌의 억제 시스템이 약화</strong>된다는 점입니다. 각성 시 활성화되는 하향식 억제(descending inhibition)가 감소하면, 청각 피질의 자발 발화가 더욱 활발해집니다. 이 때문에 수면 장애는 이명을 악화시키고, 역으로 이명은 수면을 방해하는 양방향 악순환을 형성합니다.</p>
+
+    <div class="evidence-box">
+      <div class="evidence-box-label">수면-이명 상호작용 근거</div>
+      <ul>
+        <li>Hallam RS et al. (1988). Psychological aspects of tinnitus. <em>Contrib Med Psychol.</em> — 이명 고통의 심리적 조절 메커니즘 초기 모델</li>
+        <li>Cronlein T et al. (2016). Insomnia in patients with tinnitus. <em>Prog Brain Res.</em> — 이명 환자의 수면 장애 유병률 및 양방향 관계</li>
+        <li>신경생리학적 메커니즘: Norea AJ & Møller AR, 중추 감작 및 하향 억제 약화 모델</li>
+      </ul>
+    </div>
+
+    <h2>이명의 치료: 근거 수준별 접근</h2>
+
+    <p>현재까지 이명을 완전히 소거하는 약물은 존재하지 않습니다. 이것은 의학의 한계가 아니라, 이명의 본질이 뇌의 구조적·기능적 재편성이기 때문입니다. 임상에서 사용 가능한 치료들은 이명 자체를 없애는 것이 아니라, <strong>이명에 대한 뇌의 반응 방식을 바꾸는 것</strong>을 목표로 합니다.</p>
+
+    <div class="treatment-grid">
+      <div class="treatment-card">
+        <div class="treatment-card-title">이명 재훈련 치료 (TRT)</div>
+        <span class="treatment-card-level level-a">근거 수준 A</span>
+        <p>광대역 소음 발생기와 습관화 상담(directive counseling)을 결합. 이명 신호를 중립적 자극으로 재분류하도록 청각 피질을 훈련. 12–18개월 소요. Jastreboff & Hazell의 신경생리학 모델에 기반.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">인지행동치료 (CBT)</div>
+        <span class="treatment-card-level level-a">근거 수준 A</span>
+        <p>이명 자체보다 이명에 대한 인지적 반응을 교정. 이명의 "위협성" 평가를 낮추고 주의 편향(attention bias)을 감소. 메타분석에서 삶의 질과 고통 지수 유의미한 개선 확인.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">소리 치료 (Sound Therapy)</div>
+        <span class="treatment-card-level level-b">근거 수준 B</span>
+        <p>이명 주파수 주변의 소리로 청각 피질의 자발 발화를 조절. Notched Music Therapy, 광대역 소음 등 다양한 형태. TRT 프로토콜 내에서 사용 시 효과 더 명확.</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-card-title">경두개 자기 자극 (rTMS)</div>
+        <span class="treatment-card-level level-c">근거 수준 C</span>
+        <p>청각 피질 및 전두두정 연결의 비정상 활성 조절. 일부 무작위 대조 연구에서 단기 효과 보고. 현재 표준 치료로는 미확립. 연구 단계에 가까움.</p>
+      </div>
+    </div>
+
+    <h3>청력 보조 기기의 역할</h3>
+
+    <p>동반 난청이 있는 이명 환자에서 보청기 착용은 단순히 소리를 증폭하는 것 이상의 역할을 합니다. 외부 청각 입력을 증가시킴으로써 청각 피질의 비정상적 자발 발화를 억제하고, 과도하게 상향 조정된 청각 이득을 정상화하는 방향으로 작용합니다. 청력 손실과 이명이 공존하는 경우, 청각 평가와 보청기 상담은 치료 계획의 핵심 요소입니다.</p>
+
+    <h2>이명을 가진 뇌와 함께 살아가는 법</h2>
+
+    <p>이명 치료의 목표는 소리를 없애는 것이 아니라, <strong>이명이 삶을 지배하지 못하도록 뇌의 반응 패턴을 바꾸는 것</strong>입니다. 이 목표 설정의 전환은 단순한 위로가 아니라, TRT와 CBT가 실제로 작동하는 신경과학적 근거에 기반합니다.</p>
+
+    <p>습관화(habituation)란 특정 자극에 대해 뇌가 "위협적이지 않다"고 분류하면서 주의 자원 배분을 줄이는 과정입니다. 이명 신호가 뇌의 위협 감지 회로(변연계, 전전두엽)에서 중립적으로 처리될수록, 이명은 의식에서 사라지지 않더라도 삶의 질에 미치는 영향이 현저히 줄어듭니다.</p>
+
+    <div class="callout">
+      <div class="callout-label">임상적 시사점</div>
+      <p>이명을 경험하고 있다면, 이것이 귀의 구조적 손상을 반영하는 것이 아닐 가능성이 높습니다. 신경과적 평가를 통해 red flag를 배제하고, 청력 검사로 동반 난청을 확인한 뒤, 현재 근거가 가장 충분한 접근법(TRT 또는 CBT)을 고려하는 것이 적절한 임상 경로입니다.</p>
+    </div>
+
+    <!-- AUTHOR CARD -->
+    <div class="author-card">
+      <div class="author-avatar">🧠</div>
+      <div>
+        <div class="author-name">Dr.H (함지현)</div>
+        <div class="author-title">함지현 원장, 신경과 전문의</div>
+        <div class="author-creds">연세대학교 의과대학 졸업 · 세브란스병원 신경과 출신 · 대한신경과학회 정회원</div>
+      </div>
+    </div>
+
+    <!-- RELATED POSTS -->
+    <div class="related">
+      <div class="related-title">관련 글</div>
+      <div class="related-links">
+        <a href="/blog/만성통증-중추감작/" class="related-link">
+          <div class="related-link-icon">🧩</div>
+          <div>
+            <div class="related-link-text">만성 통증과 신경계: 왜 통증은 오래 지속되는가</div>
+            <div class="related-link-sub">중추감작 메커니즘과 통증의 신경과학</div>
+          </div>
+        </a>
+        <a href="/blog/dementia-modifiable-risk-factors/" class="related-link">
+          <div class="related-link-icon">🧠</div>
+          <div>
+            <div class="related-link-text">치매의 수정 가능한 위험 인자</div>
+            <div class="related-link-sub">신경과 전문의가 설명하는 뇌 건강 관리</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /.article-body -->
+
+  <!-- SIG BLOCK -->
+  <div class="sig-block">
+    <div class="sig-name">Dr.H (함지현)</div>
+    <div class="sig-title">함지현 원장, 신경과 전문의</div>
+    <ul class="sig-creds">
+      <li>연세대학교 의과대학 졸업</li>
+      <li>세브란스병원 신경과 출신</li>
+      <li>대한신경과학회 정회원</li>
+      <li>대한파킨슨병 및 이상운동질환 학회 정회원</li>
+      <li>대한기능의학회 정회원</li>
+    </ul>
+    <p class="sig-notice">이 글은 의학 교육 목적으로 작성된 것으로, 개인의 진단이나 치료를 대체하지 않습니다. 이명 증상이 있는 경우 신경과 또는 이비인후과 전문의의 진료를 받으시기 바랍니다.</p>
+  </div>
+
+</div><!-- /.article-wrap -->
+
+<footer>
+  <p>© 2026 NervLock Lab · <a href="/en/">English</a> · <a href="/">홈</a> · <a href="/blog/">블로그</a></p>
+  <p style="margin-top:8px; font-size:12px;">본 사이트의 콘텐츠는 의학적 조언을 대체하지 않습니다.</p>
+</footer>
+
+</body>
+</html>
